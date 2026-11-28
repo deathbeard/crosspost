@@ -228,5 +228,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n37eltbil22c",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n37eltbil22c"
     }
+  },
+  "https://www.undermanager.com/calm-into-saturday/": {
+    "mastodon": {
+      "id": "117694202438680406",
+      "url": "https://mastodon.social/@undermanager/117694202438680406"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n3eratjcqj24",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n3eratjcqj24"
+    }
   }
 }
