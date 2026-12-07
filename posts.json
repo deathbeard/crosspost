@@ -258,5 +258,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n3my6wvixc2r",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n3my6wvixc2r"
     }
+  },
+  "https://www.undermanager.com/on-powerpoint-in-the-age-of-remote/": {
+    "mastodon": {
+      "id": "117742153255449619",
+      "url": "https://mastodon.social/@undermanager/117742153255449619"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n422odwwus24",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n422odwwus24"
+    }
   }
 }
