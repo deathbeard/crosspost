@@ -268,5 +268,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n422odwwus24",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n422odwwus24"
     }
+  },
+  "https://www.undermanager.com/here-come-the-companions/": {
+    "mastodon": {
+      "id": "117753038051242384",
+      "url": "https://mastodon.social/@undermanager/117753038051242384"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n46ve6nypo2r",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n46ve6nypo2r"
+    }
   }
 }
