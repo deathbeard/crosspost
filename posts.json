@@ -278,5 +278,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n46ve6nypo2r",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n46ve6nypo2r"
     }
+  },
+  "https://www.undermanager.com/all-the-government-ai/": {
+    "mastodon": {
+      "id": "117766534157948131",
+      "url": "https://mastodon.social/@undermanager/117766534157948131"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4ev5iahse2t",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4ev5iahse2t"
+    }
   }
 }
