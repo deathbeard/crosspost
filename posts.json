@@ -288,5 +288,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4ev5iahse2t",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4ev5iahse2t"
     }
+  },
+  "https://www.undermanager.com/up-early-with-the-robot/": {
+    "mastodon": {
+      "id": "117770760936112187",
+      "url": "https://mastodon.social/@undermanager/117770760936112187"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4gr7mhzo62f",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4gr7mhzo62f"
+    }
   }
 }
