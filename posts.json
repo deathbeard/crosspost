@@ -318,5 +318,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4mr3jts2t24",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4mr3jts2t24"
     }
+  },
+  "https://www.undermanager.com/clear-concise-and-catchy/": {
+    "mastodon": {
+      "id": "117798490005216859",
+      "url": "https://mastodon.social/@undermanager/117798490005216859"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4t3bd74sl2n",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4t3bd74sl2n"
+    }
   }
 }
