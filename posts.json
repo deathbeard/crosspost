@@ -328,5 +328,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4t3bd74sl2n",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4t3bd74sl2n"
     }
+  },
+  "https://www.undermanager.com/music-for-graphic-design/": {
+    "mastodon": {
+      "id": "117801094031945950",
+      "url": "https://mastodon.social/@undermanager/117801094031945950"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4uabjd2sf2t",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4uabjd2sf2t"
+    }
   }
 }
