@@ -338,5 +338,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n4uabjd2sf2t",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n4uabjd2sf2t"
     }
+  },
+  "https://www.undermanager.com/products-beat-patience/": {
+    "mastodon": {
+      "id": "117818854993008751",
+      "url": "https://mastodon.social/@undermanager/117818854993008751"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n544oarr5r23",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n544oarr5r23"
+    }
   }
 }
