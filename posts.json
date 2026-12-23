@@ -368,5 +368,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5bj5fhadw2a",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5bj5fhadw2a"
     }
+  },
+  "https://www.undermanager.com/blog-all-highlighted-passages/": {
+    "mastodon": {
+      "id": "117835080227762211",
+      "url": "https://mastodon.social/@undermanager/117835080227762211"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5ddanuz4p2r",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5ddanuz4p2r"
+    }
   }
 }
