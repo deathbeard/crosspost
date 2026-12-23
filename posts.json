@@ -378,5 +378,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5ddanuz4p2r",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5ddanuz4p2r"
     }
+  },
+  "https://www.undermanager.com/shame-about-the-housing-what-about-the-sign/": {
+    "mastodon": {
+      "id": "117836778028926700",
+      "url": "https://mastodon.social/@undermanager/117836778028926700"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5e3epawrt2e",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5e3epawrt2e"
+    }
   }
 }
