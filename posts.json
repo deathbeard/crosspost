@@ -398,5 +398,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5fyc7erww2l",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5fyc7erww2l"
     }
+  },
+  "https://www.undermanager.com/danny-thompson-70-years-of-serving-the-song/": {
+    "mastodon": {
+      "id": "117852783603919232",
+      "url": "https://mastodon.social/@undermanager/117852783603919232"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5l6t75yab2e",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5l6t75yab2e"
+    }
   }
 }
