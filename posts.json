@@ -408,5 +408,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5l6t75yab2e",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5l6t75yab2e"
     }
+  },
+  "https://www.undermanager.com/how-much-for-the-bt-tower/": {
+    "mastodon": {
+      "id": "117859163417551146",
+      "url": "https://mastodon.social/@undermanager/117859163417551146"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5nzijbbba2e",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5nzijbbba2e"
+    }
   }
 }
