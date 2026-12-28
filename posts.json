@@ -418,5 +418,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5nzijbbba2e",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5nzijbbba2e"
     }
+  },
+  "https://www.undermanager.com/driving-home-from-home/": {
+    "mastodon": {
+      "id": "117865504577062769",
+      "url": "https://mastodon.social/@undermanager/117865504577062769"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5qtlzmshg2g",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5qtlzmshg2g"
+    }
   }
 }
