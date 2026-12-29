@@ -428,5 +428,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5qtlzmshg2g",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5qtlzmshg2g"
     }
+  },
+  "https://www.undermanager.com/the-london-review-of-tiktoks-29-12-26/": {
+    "mastodon": {
+      "id": "117871106785051842",
+      "url": "https://mastodon.social/@undermanager/117871106785051842"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n5td7mwg322w",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n5td7mwg322w"
+    }
   }
 }
