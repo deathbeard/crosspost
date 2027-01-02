@@ -458,5 +458,15 @@
       "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n62pwpu47h2l",
       "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n62pwpu47h2l"
     }
+  },
+  "https://www.undermanager.com/exo-exo/": {
+    "mastodon": {
+      "id": "117894036082394416",
+      "url": "https://mastodon.social/@undermanager/117894036082394416"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:omltzurk4a26abnqest2jwdn/app.bsky.feed.post/3n65j2nlql22e",
+      "url": "https://bsky.app/profile/undermanager.bsky.social/post/3n65j2nlql22e"
+    }
   }
 }
